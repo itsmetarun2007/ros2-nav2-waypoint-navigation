@@ -112,8 +112,31 @@ The robot will attempt to navigate through the four predefined waypoints sequent
 **Note:** The simulation, localization and Navigation2 stack must be running before executing the Python script.
 
 ## Screenshots
+## Project Screenshots
 
-Screenshots from the simulation and navigation environment will be added here.
+### 1. Gazebo Simulation – LiDAR Visualization
+
+The TurtleBot3 Waffle robot operating in the Gazebo simulation environment with LiDAR visualization.
+
+![Gazebo LiDAR Visualization](images/gazebo_lidar_visualization.png)
+
+### 2. RViz2 – Navigation Visualization
+
+Visualization of the robot and its navigation environment using RViz2.
+
+![RViz2 Navigation](images/rviz2_navigation_visualization.png)
+
+### 3. ROS 2 Node Graph
+
+ROS 2 node graph showing the communication structure of the navigation system.
+
+![ROS 2 Node Graph](images/ros2_node_graph.png)
+
+### 4. ROS 2 Terminal – Navigation Output
+
+Terminal output showing ROS 2 navigation nodes, topics and system information.
+
+![ROS 2 Terminal](images/terminal_ros2_navigation.png)
 
 ### Gazebo Simulation
 
