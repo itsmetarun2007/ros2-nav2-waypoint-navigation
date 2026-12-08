@@ -43,7 +43,7 @@ ros2-nav2-waypoint-navigation/
 ├── .gitignore
 ├── LICENSE
 │
-└── screenshots/
+└── images/
     ├── gazebo_simulation.png
     ├── rviz_navigation.png
     └── ros2_node_graph.png
